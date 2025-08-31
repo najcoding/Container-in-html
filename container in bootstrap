@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+</head>
+<body>
+<div class="container border 5px solid black">
+<h1>My favourite hobbies are playing sports</h1>
+<p>I love to play basket ball and football</p>
+</div>
+<div class="container p-300 mb-300 bg-primary text-white">
+<h1>Football</h1>
+<p>Football is a contact sport where the main goal is to get the ball in the net of the opponent</p>
+</div>
+<div class="container p-3 my-3 bg-danger text-white">
+<h1>my role model is Ronaldo</h1><p>He has scored lots of goals and is a very nice person</p>
+</div>
+</body>
+</html>
